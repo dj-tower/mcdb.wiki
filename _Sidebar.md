@@ -1,0 +1,1 @@
+[Marvel API Doc](https://developer.marvel.com/docs)
